@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Interactive portfolio of Dineshkumar A, a fresher web developer focused on responsive, database-driven web applications."
+    />
+    <title>Dineshkumar A | Web Developer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas class="ambient-canvas" id="ambientCanvas" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Dineshkumar A home">
+        <span class="brand-mark">DA</span>
+        <span>Dineshkumar</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch theme" data-theme-toggle>
+        <span aria-hidden="true">◐</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Fresher Web Developer</p>
+          <h1>Building clean, responsive web apps with practical backend logic.</h1>
+          <p class="hero-text">
+            I am Dineshkumar A, a Computer Science student from Pudukkottai with strong
+            fundamentals in HTML, CSS, JavaScript, PHP, Node.js, and MySQL.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">
+              <span aria-hidden="true">↳</span>
+              View Work
+            </a>
+            <a class="button ghost" href="mailto:dkdhinesh562@gmail.com">
+              <span aria-hidden="true">✉</span>
+              Contact Me
+            </a>
+          </div>
+        </div>
+
+        <aside class="profile-panel reveal" aria-label="Profile snapshot">
+          <div class="profile-orbit" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="avatar">DA</div>
+          <h2>Dineshkumar A</h2>
+          <p>Responsive design, REST APIs, CRUD workflows, and database-driven applications.</p>
+          <div class="stats-grid">
+            <div>
+              <strong>8.9</strong>
+              <span>CGPA</span>
+            </div>
+            <div>
+              <strong>2026</strong>
+              <span>B.Sc CS</span>
+            </div>
+            <div>
+              <strong>5+</strong>
+              <span>Core Tools</span>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section intro-band reveal" aria-label="Profile summary">
+        <p>
+          Entry-level developer passionate about writing maintainable code, creating usable
+          interfaces, and connecting frontends with practical backend/database flows.
+        </p>
+      </section>
+
+      <section class="section" id="skills">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Technical Toolkit</p>
+          <h2>Skills that cover the full web app flow.</h2>
+        </div>
+        <div class="skill-controls reveal" role="tablist" aria-label="Skill categories">
+          <button class="chip active" type="button" data-filter="all">All</button>
+          <button class="chip" type="button" data-filter="frontend">Frontend</button>
+          <button class="chip" type="button" data-filter="backend">Backend</button>
+          <button class="chip" type="button" data-filter="database">Database</button>
+          <button class="chip" type="button" data-filter="tools">Tools</button>
+        </div>
+        <div class="skills-grid" aria-live="polite">
+          <article class="skill-card reveal" data-category="frontend">
+            <span>HTML5</span>
+            <meter min="0" max="100" value="88">88%</meter>
+          </article>
+          <article class="skill-card reveal" data-category="frontend">
+            <span>CSS3</span>
+            <meter min="0" max="100" value="86">86%</meter>
+          </article>
+          <article class="skill-card reveal" data-category="frontend">
+            <span>JavaScript</span>
+            <meter min="0" max="100" value="78">78%</meter>
+          </article>
+          <article class="skill-card reveal" data-category="frontend">
+            <span>Bootstrap</span>
+            <meter min="0" max="100" value="80">80%</meter>
+          </article>
+          <article class="skill-card reveal" data-category="backend">
+            <span>Node.js</span>
+            <meter min="0" max="100" value="68">68%</meter>
+          </article>
+          <article class="skill-card reveal" data-category="backend">
+            <span>PHP</span>
+            <meter min="0" max="100" value="74">74%</meter>
+          </article>
+          <article class="skill-card reveal" data-category="database">
+            <span>MySQL</span>
+            <meter min="0" max="100" value="76">76%</meter>
+          </article>
+          <article class="skill-card reveal" data-category="tools">
+            <span>Git & GitHub</span>
+            <meter min="0" max="100" value="72">72%</meter>
+          </article>
+        </div>
+      </section>
+
+      <section class="section split-section" id="projects">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Selected Work</p>
+          <h2>Projects with real application patterns.</h2>
+        </div>
+        <div class="project-board">
+          <article class="project-card reveal">
+            <div class="project-visual commerce" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="project-content">
+              <p class="project-type">Web Application</p>
+              <h3>Ecommerce Website</h3>
+              <p>
+                Built a responsive shopping-style web experience with HTML, CSS, JavaScript,
+                PHP, and MySQL, focused on usable layouts and database-backed flows.
+              </p>
+              <div class="tag-list">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>PHP</span>
+                <span>MySQL</span>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-visual records" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="project-content">
+              <p class="project-type">CRUD System</p>
+              <h3>Student Records Manager</h3>
+              <p>
+                Developed a database-driven application for managing student records efficiently,
+                including CRUD operations, responsive screens, and structured backend integration.
+              </p>
+              <div class="tag-list">
+                <span>CRUD</span>
+                <span>REST API</span>
+                <span>MVC</span>
+                <span>Responsive UI</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section timeline-section" id="education">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Learning Path</p>
+          <h2>Education and certifications.</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <p>2023 - 2026</p>
+            <h3>B.Sc Computer Science</h3>
+            <span>H.H. The Rajah's College</span>
+            <strong>CGPA: 8.9</strong>
+          </article>
+          <article class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <p>Certification</p>
+            <h3>Web Development Certification</h3>
+            <span>Frontend and practical web fundamentals</span>
+          </article>
+          <article class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <p>Training</p>
+            <h3>Responsive Web Design</h3>
+            <span>Layouts that adapt cleanly across devices</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact-section reveal" id="contact">
+        <div>
+          <p class="eyebrow">Let's Connect</p>
+          <h2>Available for entry-level web development opportunities.</h2>
+          <p>
+            I am ready to contribute to real-world software projects, learn from strong teams,
+            and keep improving through practical development work.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a class="contact-link" href="mailto:dkdhinesh562@gmail.com">dkdhinesh562@gmail.com</a>
+          <a class="contact-link" href="tel:+917448347359">+91 74483 47359</a>
+          <a class="contact-link" href="https://linkedin.com/in/dineshkumar">LinkedIn</a>
+          <a class="contact-link" href="https://github.com/dineshkumar">GitHub</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Designed and built for Dineshkumar A.</span>
+      <a href="#home">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

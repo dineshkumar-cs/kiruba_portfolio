@@ -1,0 +1,17 @@
+{
+  "name": "portfolio",
+  "version": "1.0.0",
+  "description": "Interactive portfolio for Dineshkumar A",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "portfolio",
+    "web-developer",
+    "frontend"
+  ],
+  "author": "Dineshkumar A",
+  "license": "ISC",
+  "type": "commonjs"
+}
